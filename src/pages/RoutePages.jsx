@@ -4,6 +4,7 @@ import Categories from "../components/Categories/Categories";
 import FeaturedProducts from "../components/FeaturedProducts";
 import ProductCard from "../components/ProductCard/ProductCard";
 import products from "../constants/products";
+import Profile from "./Profile/Profile";
 
 const pageShellClasses =
   "mx-auto flex min-h-[60vh] max-w-7xl flex-col justify-center px-6 py-20 lg:px-10";
@@ -226,3 +227,4 @@ export function NotFoundPage() {
     </PageShell>
   );
 }
+export { Profile as ProfilePage };

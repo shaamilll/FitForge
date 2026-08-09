@@ -174,7 +174,7 @@ const Navbar = () => {
             <IconButton
               icon={<FiUser />}
               label="Account"
-              onClick={() => navigate("/about")}
+              onClick={() => navigate("/profile")}
             />
           </div>
 

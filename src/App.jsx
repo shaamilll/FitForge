@@ -9,6 +9,7 @@ import {
   WomenPage,
   CollectionsPage,
   AboutPage,
+  ProfilePage,
   NotFoundPage,
 } from "./pages/RoutePages";
 
@@ -70,6 +71,7 @@ function App() {
             </PageTransition>
           }
         />
+        <Route path="/profile" element={<ProfilePage />} />
         <Route
           path="*"
           element={
