@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import ProductCard from '../ProductCard';
+import ProductCard from "../ProductCard";
 
 const ProductGrid = ({ products = [] }) => {
   if (products.length === 0) {
