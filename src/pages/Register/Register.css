@@ -1,0 +1,242 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+
+*{
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+
+.register-page{
+
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#fafafa;
+    position:relative;
+    overflow:hidden;
+
+}
+
+
+.register-container{
+
+    width:650px;
+    padding:45px;
+    background:white;
+    border-radius:25px;
+
+    box-shadow:
+    0 25px 60px rgba(0,0,0,0.12);
+
+    z-index:2;
+
+}
+
+
+
+.brand{
+
+    text-align:center;
+    font-size:34px;
+    font-weight:700;
+    color:#111;
+
+}
+
+
+.brand span{
+    color:#ff7900;
+}
+
+
+
+h1{
+
+    text-align:center;
+    margin:20px 0 5px;
+    color:#111;
+
+}
+
+
+p{
+
+    text-align:center;
+    color:#777;
+    margin-bottom:30px;
+
+}
+
+
+
+.row{
+
+    display:flex;
+    gap:18px;
+    margin-bottom:18px;
+
+}
+
+
+
+.input-group{
+
+    flex:1;
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+    background:#f5f5f5;
+    padding:14px 16px;
+    border-radius:14px;
+
+}
+
+
+
+.input-group svg{
+
+    color:#ff7900;
+
+}
+
+
+input{
+
+    border:none;
+    outline:none;
+    background:none;
+    width:100%;
+    font-size:14px;
+
+}
+
+
+
+select{
+
+    flex:1;
+    padding:14px;
+    border:none;
+    outline:none;
+
+    background:#f5f5f5;
+    border-radius:14px;
+
+    color:#555;
+
+}
+
+
+
+.full-select{
+
+    width:100%;
+    margin-bottom:25px;
+
+}
+
+
+
+button{
+
+    width:100%;
+    padding:16px;
+
+    border:none;
+    border-radius:15px;
+
+    background:#ff7900;
+    color:white;
+
+    font-size:16px;
+    font-weight:600;
+
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+
+
+button:hover{
+
+    transform:translateY(-3px);
+    background:#e86d00;
+
+}
+
+
+
+.login{
+
+    text-align:center;
+    margin-top:22px;
+    color:#777;
+
+}
+
+
+.login span{
+
+    color:#ff7900;
+    font-weight:600;
+
+}
+
+
+
+.glow{
+
+    position:absolute;
+    border-radius:50%;
+
+}
+
+
+.glow-one{
+
+    width:350px;
+    height:350px;
+
+    background:rgba(255,121,0,.18);
+
+    top:-120px;
+    left:-100px;
+
+}
+
+
+.glow-two{
+
+    width:300px;
+    height:300px;
+
+    background:rgba(0,0,0,.08);
+
+    bottom:-100px;
+    right:-100px;
+
+}
+
+
+
+@media(max-width:700px){
+
+.register-container{
+
+width:90%;
+padding:30px;
+
+}
+
+
+.row{
+
+flex-direction:column;
+
+}
+
+}

@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fafafa;
+  overflow: hidden;
+  position: relative;
+}
+
+
+/* Background effects */
+
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(2px);
+  z-index: 0;
+}
+
+.one {
+  width: 350px;
+  height: 350px;
+  background: rgba(255, 122, 0, 0.15);
+  top: -100px;
+  left: -100px;
+}
+
+.two {
+  width: 300px;
+  height: 300px;
+  background: rgba(0,0,0,0.08);
+  bottom: -120px;
+  right: -80px;
+}
+
+
+/* Card */
+
+.register-card {
+  width: 420px;
+  padding: 45px;
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(15px);
+  border-radius: 25px;
+  box-shadow: 
+    0 20px 50px rgba(0,0,0,0.12);
+  z-index: 2;
+}
+
+
+/* Logo */
+
+.logo {
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+  color: #111;
+}
+
+.logo span {
+  color: #ff7900;
+}
+
+
+h1 {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 28px;
+  color: #111;
+}
+
+
+.subtitle {
+  text-align: center;
+  color: #777;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+
+/* Inputs */
+
+.input-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #f5f5f5;
+  padding: 14px 16px;
+  border-radius: 14px;
+  margin-bottom: 18px;
+  transition: 0.3s;
+}
+
+
+.input-box:focus-within {
+  box-shadow: 0 0 0 2px #ff7900;
+}
+
+
+.input-box svg {
+  color: #ff7900;
+  font-size: 20px;
+}
+
+
+.input-box input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 15px;
+}
+
+
+.eye {
+  cursor: pointer;
+  color: #555;
+}
+
+
+/* Button */
+
+.register-btn {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 14px;
+  background: #ff7900;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+.register-btn:hover {
+  background: #e96800;
+  transform: translateY(-2px);
+}
+
+
+/* Login */
+
+.login-text {
+  text-align: center;
+  margin-top: 25px;
+  color: #666;
+  font-size: 14px;
+}
+
+
+.login-text span {
+  color: #ff7900;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+/* Mobile */
+
+@media(max-width:500px){
+
+.register-card{
+  width:90%;
+  padding:30px;
+}
+
+}
